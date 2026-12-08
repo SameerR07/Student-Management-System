@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10172b">
+<title>CampusFlow — Smart Student Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="toast-region" aria-live="polite"></div>
+<div id="auth-view" class="auth-shell">
+  <div class="auth-art">
+    <div class="brand light"><span class="brand-mark">✦</span> campusflow</div>
+    <div class="art-copy"><span class="eyebrow">YOUR ACADEMIC COMPANION</span><h1>Make room for<br><em>what matters.</em></h1><p>One calm space for classes, deadlines, attendance and progress.</p></div>
+    <div class="art-bottom"><span>PLAN SMARTER</span><span>·</span><span>LEARN BETTER</span><span>·</span><span>GROW TOGETHER</span></div>
+    <div class="orb orb-one"></div><div class="orb orb-two"></div>
+  </div>
+  <div class="auth-panel">
+    <div class="mobile-brand brand"><span class="brand-mark">✦</span> campusflow</div>
+    <div class="auth-card">
+      <span class="eyebrow" id="auth-eyebrow">WELCOME BACK</span><h2 id="auth-title">Sign in to your space</h2>
+      <p class="muted" id="auth-subtitle">Choose your portal and continue where you left off.</p>
+      <div class="role-switch"><button class="role-option active" data-role="student">Student</button><button class="role-option" data-role="teacher">Teacher</button></div>
+      <form id="login-form">
+        <label id="user-label" for="login-user">Student ID or email</label><input id="login-user" autocomplete="username" placeholder="e.g. STU1024" required>
+        <label for="login-password">Password</label><div class="password-wrap"><input id="login-password" type="password" autocomplete="current-password" placeholder="Enter your password" required><button type="button" id="toggle-password" class="eye-btn" aria-label="Show password">◉</button></div>
+        <button class="btn primary full" type="submit">Continue <span>→</span></button>
+      </form>
+      <div class="demo-box"><strong>Try the demo</strong><div><span>Student</span><code>STU1024 / student123</code></div><div><span>Teacher</span><code>TEACH01 / teacher123</code></div></div>
+      <p class="tiny muted">Demo project · Sample data is stored in this browser only.</p>
+    </div>
+  </div>
+</div>
+
+<div id="app-view" class="app-shell hidden">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><span class="brand-mark">✦</span> campusflow</div>
+    <div class="workspace-label">WORKSPACE</div>
+    <nav id="side-nav"></nav>
+    <div class="sidebar-bottom">
+      <div class="help-card"><div class="help-icon">✧</div><strong>Small steps add up.</strong><p>Keep showing up. Your progress is being built.</p></div>
+      <button class="profile-mini" id="profile-mini"><span class="avatar" id="mini-avatar">S</span><span><b id="mini-name">Student</b><small id="mini-role">Student account</small></span><span class="dots">···</span></button>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="icon-btn mobile-menu" id="mobile-menu">☰</button><div><div class="crumb">Workspace <span>/</span> <b id="page-crumb">Overview</b></div><div class="top-greeting" id="top-greeting">Good morning</div></div><div class="top-actions"><button class="icon-btn" id="today-btn" title="Today's date">▦</button><button class="icon-btn notification-btn" id="notification-btn" title="Notifications">♧<i></i></button><div class="top-avatar" id="top-avatar">S</div></div></header>
+    <section class="content" id="page-content"></section>
+    <footer>CampusFlow <span>•</span> Smart Student Management & Reminder System <span class="footer-right">Made for better learning days</span></footer>
+  </main>
+</div>
+<div class="modal-backdrop hidden" id="modal-backdrop"><div class="modal" id="modal"><button class="modal-close" id="modal-close">×</button><div id="modal-content"></div></div></div>
+<script src="app.js"></script>
+</body></html>
