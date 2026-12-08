@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # CampusFlow — Smart Student Management & Reminder System
 
 A responsive browser-based project prototype built from the supplied minor-project presentation.
